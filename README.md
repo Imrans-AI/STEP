@@ -8,7 +8,7 @@ Official implementation of **STEP (Structure-Informed TCR–Epitope Prediction)*
 
 > **STEP: Prediction of TCRβ–epitope binding specificity via structure-informed physicochemical interaction maps**
 > Muhammad Imran1,2, [Syed Mansoor Jan1,2, Muhammad Rizwan1,2, Adil Farooq1,2, Waqar Ali1,2, Yanjing Wang3, Numan Yousaf1,2, Jiayi Li1,2, Wenji Ma5, Dongqing Wei*1,2,4,6]
-> *Manuscript submitted to Protein Science *, 2026
+> *Accepted for publication in Protein Science*, 2026
 
 ---
 
@@ -261,7 +261,7 @@ If you use STEP in your research, please cite:
   author={Imran, Muhammad and Jan, Syed Mansoor and Rizwan, Muhammad and Farooq, Adil and Ali, Waqar and Wang, Yanjing and Yousaf, Numan and Li, Jiayi and Ma, Wenji and Wei, Dongqing},
   journal={Protein Science},
   year={2026},
-  note={Manuscript under review}
+  note={Accepted for publication}
 }
 ```
 
